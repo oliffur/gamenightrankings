@@ -114,3 +114,11 @@ Akash: +2.00, Anna: +1.10, Dev: -0.30, Garrick: -1.20, Leo: -0.30, Oliver: +1.10
 Akash: -0.70, Alexandra: -0.70, Anna: +1.30, Egor: -0.70, Garrick: +1.30, Leo: +1.30, Oliver: +1.30, Peter: -0.70, Summer: -1.60
 11/16/2026|Quest|Tyler,Leo,Oliver,Garrick;Dev,Feli,Akash,Egor|0;1
 Akash: -0.70, Dev: -0.70, Egor: -0.70, Feli: -1.60, Garrick: +1.30, Leo: +1.30, Oliver: +1.30, Tyler: +2.20
+11/23/2026|Codenames|Harsha,Justin,Anna,Charmaine(Oliver),Charmaine(Amy),Oliver;Tara,Joanne,Harsh,Phoebe,Amy,Jovan|0;1
+Amy: -1.60, Anna: +1.30, Charmaine(Amy): +2.20, Charmaine(Oliver): +2.20, Harsh: -0.70, Harsha: +1.30, Joanne: -0.70, Jovan: -1.60, Justin: +2.20, Oliver: +1.30, Phoebe: -0.70, Tara: -0.70
+11/23/2026|Codenames|Harsha,Justin,Anna,Charmaine(Oliver),Charmaine(Amy),Oliver;Tara,Joanne,Harsh,Phoebe,Amy,Jovan|0;1
+Amy: -1.60, Anna: +1.30, Charmaine(Amy): +2.20, Charmaine(Oliver): +2.20, Harsh: -0.70, Harsha: +1.30, Joanne: -0.70, Jovan: -0.70, Justin: +2.20, Oliver: +1.30, Phoebe: -0.70, Tara: -0.70
+11/23/2026|Secret Hitler|Oliver,Charmaine(Oliver),Phoebe,Tara,Jovan;Amy,Charmaine(Amy),Harsha,Justin,Harsh,Joanne|0;1
+Amy: -1.60, Charmaine(Amy): -0.70, Charmaine(Oliver): +1.30, Harsh: -0.70, Harsha: -1.60, Joanne: -0.70, Jovan: +1.30, Justin: -0.70, Oliver: +1.30, Phoebe: +2.20, Tara: +2.20
+11/23/2026|Hot Streak|Oliver;Charmaine(Amy);Anna;Amy;Justin;Charmaine(Oliver);Harsha|0;1;2;2;3;4;5
+Amy: +1.70, Anna: +0.80, Charmaine(Amy): +5.20, Charmaine(Oliver): -3.70, Harsha: -6.60, Justin: -0.80, Oliver: +6.30

@@ -4,41 +4,44 @@
 
 | Player | Score | Wins | Losses | Win % |
 | --- | --- | --- | --- | --- |
+| Oliver | 121.40 | 30 | 32 | 48% |
 | Garrick | 119.00 | 29 | 20 | 59% |
-| Oliver | 111.20 | 26 | 32 | 45% |
 | Feli | 110.30 | 9 | 9 | 50% |
 | Wincy | 109.40 | 8 | 4 | 67% |
-| Amy | 108.60 | 4 | 3 | 57% |
+| Anna | 109.20 | 7 | 3 | 70% |
+| Charmaine(Amy) | 108.90 | 2 | 2 | 50% |
 | Flo | 107.40 | 4 | 2 | 67% |
 | Summer | 107.20 | 9 | 14 | 39% |
-| Jovan | 107.00 | 7 | 6 | 54% |
 | Serena | 106.50 | 4 | 4 | 50% |
 | Allan | 106.50 | 9 | 15 | 38% |
+| Phoebe | 106.20 | 4 | 6 | 40% |
+| Jovan | 106.00 | 8 | 8 | 50% |
 | Kristy | 106.00 | 2 | 1 | 67% |
-| Anna | 105.80 | 5 | 2 | 71% |
-| Harsha | 105.60 | 1 | 1 | 50% |
+| Amy | 105.50 | 4 | 7 | 36% |
 | Mia | 105.50 | 3 | 0 | 100% |
 | Leo | 105.50 | 2 | 2 | 50% |
-| Phoebe | 105.40 | 3 | 4 | 43% |
 | Hayes | 104.20 | 4 | 6 | 40% |
 | Emma | 103.90 | 3 | 0 | 100% |
 | Bosco(Vivian) | 103.20 | 3 | 1 | 75% |
 | Gillian | 103.20 | 3 | 1 | 75% |
+| Justin | 102.90 | 2 | 2 | 50% |
 | Larissa(Joanne) | 102.20 | 1 | 0 | 100% |
+| Charmaine(Oliver) | 102.00 | 3 | 1 | 75% |
 | Egor | 102.00 | 7 | 13 | 35% |
+| Tara | 101.80 | 5 | 21 | 19% |
 | Ming | 101.50 | 1 | 1 | 50% |
-| Harsh | 101.20 | 5 | 9 | 36% |
 | Howard | 101.20 | 3 | 8 | 27% |
-| Tara | 101.00 | 4 | 19 | 17% |
-| Joanne | 100.80 | 1 | 2 | 33% |
 | Akash | 100.60 | 1 | 2 | 33% |
 | Adam(Allan) | 100.50 | 0 | 2 | 0% |
+| Harsha | 100.00 | 3 | 3 | 50% |
 | Vivian | 99.90 | 1 | 2 | 33% |
 | Tyler | 99.60 | 4 | 6 | 40% |
 | Elina(Egor) | 99.30 | 0 | 1 | 0% |
 | Jane | 99.30 | 1 | 4 | 20% |
 | Alex(Oliver) | 99.30 | 0 | 1 | 0% |
+| Harsh | 99.10 | 5 | 12 | 29% |
 | Dev | 99.00 | 0 | 2 | 0% |
+| Joanne | 98.70 | 1 | 5 | 17% |
 | Alima | 98.60 | 0 | 2 | 0% |
 | Peter | 98.30 | 0 | 3 | 0% |
 | Nicole | 97.20 | 0 | 7 | 0% |
@@ -100,29 +103,34 @@
 | Player | Wins | Losses | Win % |
 | --- | --- | --- | --- |
 | Wincy | 4 | 1 | 80% |
+| Anna | 3 | 0 | 100% |
 | Allan | 3 | 3 | 50% |
 | Flo | 2 | 0 | 100% |
+| Justin | 2 | 0 | 100% |
+| Charmaine(Oliver) | 2 | 0 | 100% |
+| Charmaine(Amy) | 2 | 0 | 100% |
 | Tyler | 2 | 1 | 67% |
 | Garrick | 7 | 4 | 64% |
+| Harsha | 2 | 0 | 100% |
 | Bosco(Vivian) | 1 | 0 | 100% |
-| Anna | 1 | 0 | 100% |
 | Jane | 1 | 0 | 100% |
 | Larissa(Joanne) | 1 | 0 | 100% |
 | Hayes | 1 | 1 | 50% |
 | Emma | 1 | 0 | 100% |
 | Feli | 1 | 0 | 100% |
-| Amy | 2 | 1 | 67% |
-| Jovan | 1 | 1 | 50% |
-| Tara | 1 | 3 | 25% |
 | Serena | 0 | 1 | 0% |
-| Joanne | 0 | 1 | 0% |
+| Oliver | 5 | 8 | 38% |
 | Egor | 1 | 2 | 33% |
+| Tara | 1 | 5 | 17% |
 | Summer | 0 | 2 | 0% |
+| Phoebe | 0 | 2 | 0% |
 | Vivian | 0 | 1 | 0% |
 | Gillian | 0 | 1 | 0% |
-| Harsh | 0 | 2 | 0% |
+| Jovan | 1 | 3 | 25% |
+| Joanne | 0 | 3 | 0% |
+| Amy | 2 | 3 | 40% |
 | Howard | 0 | 2 | 0% |
-| Oliver | 3 | 8 | 27% |
+| Harsh | 0 | 4 | 0% |
 
 ### Coup
 
@@ -149,6 +157,18 @@
 | Garrick | 0 | 1 | 0% |
 | Nicole | 0 | 1 | 0% |
 | Egor | 0 | 1 | 0% |
+
+### Hot Streak
+
+| Player | Wins | Losses | Win % |
+| --- | --- | --- | --- |
+| Oliver | 1 | 0 | 100% |
+| Charmaine(Amy) | 0 | 1 | 0% |
+| Amy | 0 | 1 | 0% |
+| Anna | 0 | 1 | 0% |
+| Justin | 0 | 1 | 0% |
+| Charmaine(Oliver) | 0 | 1 | 0% |
+| Harsha | 0 | 1 | 0% |
 
 ### Incan Gold
 
@@ -197,38 +217,42 @@
 
 | Player | Wins | Losses | Win % |
 | --- | --- | --- | --- |
-| Oliver | 8 | 3 | 73% |
+| Oliver | 9 | 3 | 75% |
 | Garrick | 7 | 3 | 70% |
 | Gillian | 3 | 0 | 100% |
+| Phoebe | 2 | 1 | 67% |
 | Mia | 2 | 0 | 100% |
+| Tara | 2 | 2 | 50% |
 | Summer | 3 | 3 | 50% |
 | Emma | 2 | 0 | 100% |
 | Wincy | 2 | 0 | 100% |
 | Vivian | 1 | 0 | 100% |
 | Allan | 2 | 2 | 50% |
 | Anna | 2 | 1 | 67% |
-| Amy | 1 | 1 | 50% |
-| Phoebe | 1 | 1 | 50% |
 | Feli | 1 | 1 | 50% |
 | Kristy | 1 | 0 | 100% |
 | Leo | 1 | 0 | 100% |
-| Harsh | 2 | 2 | 50% |
-| Tara | 1 | 2 | 33% |
+| Charmaine(Oliver) | 1 | 0 | 100% |
+| Jovan | 2 | 1 | 67% |
 | Hayes | 1 | 2 | 33% |
 | Tyler | 1 | 1 | 50% |
+| Harsh | 2 | 3 | 40% |
 | Howard | 1 | 3 | 25% |
+| Amy | 1 | 2 | 33% |
 | Bosco(Vivian) | 1 | 1 | 50% |
-| Jovan | 1 | 1 | 50% |
 | Elina(Egor) | 0 | 1 | 0% |
 | Adam(Allan) | 0 | 1 | 0% |
 | Alex(Oliver) | 0 | 1 | 0% |
 | Akash | 0 | 1 | 0% |
+| Charmaine(Amy) | 0 | 1 | 0% |
+| Justin | 0 | 1 | 0% |
+| Joanne | 0 | 1 | 0% |
 | Egor | 1 | 3 | 25% |
 | Peter | 0 | 2 | 0% |
 | Jane | 0 | 2 | 0% |
-| Harsha | 0 | 1 | 0% |
 | Serena | 0 | 1 | 0% |
 | Alexandra | 0 | 3 | 0% |
+| Harsha | 0 | 2 | 0% |
 
 ### Shifty Eyed Spies
 
