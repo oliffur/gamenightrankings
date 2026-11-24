@@ -38,7 +38,7 @@ GAME_CONFIG = {
     "Codenames": (GameType.TEAM_BALANCED, 1.0),
     "Incan Gold": (GameType.INDIVIDUAL_RANKED, 1.0),
     "Camel Up": (GameType.INDIVIDUAL_RANKED, 1.0),
-    "Hot Streak": (GameType.INDIVIDUAL_RANKED, 1.0),
+    "Hot Streak": (GameType.INDIVIDUAL_RANKED, 0.75),
 }
 
 
