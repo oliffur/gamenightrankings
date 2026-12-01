@@ -57,7 +57,12 @@ DATE|GAME|TEAM1_MEMBER1,TEAM1_MEMBER2,...,TEAM1_MEMBERN;TEAM2_MEMBER1...|RANK1;.
 11/16/2026|Bang|Akash;Oliver;Anna;Peter;Garrick;Dev;Leo|0;0;0;1;1;1;1
 11/16/2026|Secret Hitler|Leo,Garrick,Anna,Oliver;Peter,Akash,Summer,Alexandra,Egor|0;1
 11/16/2026|Quest|Tyler,Leo,Oliver,Garrick;Dev,Feli,Akash,Egor|0;1
-11/23/2026|Codenames|Harsha,Justin,Anna,Charmaine(Oliver),Charmaine(Amy),Oliver;Tara,Joanne,Harsh,Phoebe,Amy,Jovan|0;1
-11/23/2026|Codenames|Harsha,Justin,Anna,Charmaine(Oliver),Charmaine(Amy),Oliver;Tara,Joanne,Harsh,Phoebe,Amy,Jovan|0;1
-11/23/2026|Secret Hitler|Oliver,Charmaine(Oliver),Phoebe,Tara,Jovan;Amy,Charmaine(Amy),Harsha,Justin,Harsh,Joanne|0;1
-11/23/2026|Hot Streak|Oliver;Charmaine(Amy);Anna;Amy;Justin;Charmaine(Oliver);Harsha|0;1;2;2;3;4;5
+11/23/2026|Codenames|Harsha,Justin,Anna,Charmaine,Charmaine(Amy),Oliver;Tara,Joanne,Harsh,Phoebe,Amy,Jovan|0;1
+11/23/2026|Codenames|Harsha,Justin,Anna,Charmaine,Charmaine(Amy),Oliver;Tara,Joanne,Harsh,Phoebe,Amy,Jovan|0;1
+11/23/2026|Secret Hitler|Oliver,Charmaine,Phoebe,Tara,Jovan;Amy,Charmaine(Amy),Harsha,Justin,Harsh,Joanne|0;1
+11/23/2026|Hot Streak|Oliver;Charmaine(Amy);Anna;Amy;Justin;Charmaine;Harsha|0;1;2;2;3;4;5
+11/30/2026|Incan Gold|Wincy;Natalie;Oliver;Justin|0;1;2;3
+11/30/2026|Hot Streak|Justin;Natalie;Oliver;Charmaine;Allan;Wincy|0;1;2;3;3;4
+11/30/2026|Codenames|Oliver,Allan,Justin;Charmaine,Wincy,Natalie|0;1
+11/30/2026|Codenames|Oliver,Allan,Justin;Charmaine,Wincy,Natalie|0;1
+11/30/2026|Secret Hitler|Oliver,Allan,Justin,Natalie;Charmaine,Wincy|0;1

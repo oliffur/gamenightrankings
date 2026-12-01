@@ -4,28 +4,28 @@
 
 | Player | Score | Wins | Losses | Win % |
 | --- | --- | --- | --- | --- |
-| Oliver | 119.90 | 30 | 32 | 48% |
+| Oliver | 122.35 | 33 | 34 | 49% |
 | Garrick | 119.00 | 29 | 20 | 59% |
 | Feli | 110.30 | 9 | 9 | 50% |
-| Wincy | 109.40 | 8 | 4 | 67% |
+| Allan | 109.95 | 12 | 16 | 43% |
+| Justin | 109.55 | 6 | 3 | 67% |
 | Anna | 109.08 | 7 | 3 | 70% |
 | Charmaine(Amy) | 107.90 | 2 | 2 | 50% |
 | Flo | 107.40 | 4 | 2 | 67% |
 | Summer | 107.20 | 9 | 14 | 39% |
 | Serena | 106.50 | 4 | 4 | 50% |
-| Allan | 106.50 | 9 | 15 | 38% |
 | Phoebe | 106.20 | 4 | 6 | 40% |
 | Jovan | 106.00 | 8 | 8 | 50% |
 | Kristy | 106.00 | 2 | 1 | 67% |
+| Natalie | 105.55 | 1 | 4 | 20% |
 | Mia | 105.50 | 3 | 0 | 100% |
 | Leo | 105.50 | 2 | 2 | 50% |
 | Amy | 105.38 | 4 | 7 | 36% |
+| Wincy | 105.35 | 9 | 8 | 53% |
 | Hayes | 104.20 | 4 | 6 | 40% |
 | Emma | 103.90 | 3 | 0 | 100% |
-| Justin | 103.40 | 2 | 2 | 50% |
 | Bosco(Vivian) | 103.20 | 3 | 1 | 75% |
 | Gillian | 103.20 | 3 | 1 | 75% |
-| Charmaine(Oliver) | 103.00 | 3 | 1 | 75% |
 | Larissa(Joanne) | 102.20 | 1 | 0 | 100% |
 | Egor | 102.00 | 7 | 13 | 35% |
 | Tara | 101.80 | 5 | 21 | 19% |
@@ -34,6 +34,7 @@
 | Howard | 101.20 | 3 | 8 | 27% |
 | Akash | 100.60 | 1 | 2 | 33% |
 | Adam(Allan) | 100.50 | 0 | 2 | 0% |
+| Charmaine | 100.45 | 3 | 5 | 38% |
 | Vivian | 99.90 | 1 | 2 | 33% |
 | Tyler | 99.60 | 4 | 6 | 40% |
 | Elina(Egor) | 99.30 | 0 | 1 | 0% |
@@ -102,28 +103,29 @@
 
 | Player | Wins | Losses | Win % |
 | --- | --- | --- | --- |
-| Wincy | 4 | 1 | 80% |
+| Allan | 5 | 3 | 62% |
+| Justin | 4 | 0 | 100% |
 | Anna | 3 | 0 | 100% |
-| Allan | 3 | 3 | 50% |
 | Flo | 2 | 0 | 100% |
-| Justin | 2 | 0 | 100% |
-| Charmaine(Oliver) | 2 | 0 | 100% |
 | Charmaine(Amy) | 2 | 0 | 100% |
+| Wincy | 4 | 3 | 57% |
 | Tyler | 2 | 1 | 67% |
 | Garrick | 7 | 4 | 64% |
+| Charmaine | 2 | 2 | 50% |
 | Harsha | 2 | 0 | 100% |
 | Bosco(Vivian) | 1 | 0 | 100% |
 | Jane | 1 | 0 | 100% |
 | Larissa(Joanne) | 1 | 0 | 100% |
+| Oliver | 7 | 8 | 47% |
 | Hayes | 1 | 1 | 50% |
 | Emma | 1 | 0 | 100% |
 | Feli | 1 | 0 | 100% |
 | Serena | 0 | 1 | 0% |
-| Oliver | 5 | 8 | 38% |
 | Egor | 1 | 2 | 33% |
 | Tara | 1 | 5 | 17% |
 | Summer | 0 | 2 | 0% |
 | Phoebe | 0 | 2 | 0% |
+| Natalie | 0 | 2 | 0% |
 | Vivian | 0 | 1 | 0% |
 | Gillian | 0 | 1 | 0% |
 | Jovan | 1 | 3 | 25% |
@@ -162,12 +164,15 @@
 
 | Player | Wins | Losses | Win % |
 | --- | --- | --- | --- |
-| Oliver | 1 | 0 | 100% |
+| Oliver | 1 | 1 | 50% |
+| Justin | 1 | 1 | 50% |
 | Charmaine(Amy) | 0 | 1 | 0% |
+| Natalie | 0 | 1 | 0% |
 | Amy | 0 | 1 | 0% |
 | Anna | 0 | 1 | 0% |
-| Justin | 0 | 1 | 0% |
-| Charmaine(Oliver) | 0 | 1 | 0% |
+| Allan | 0 | 1 | 0% |
+| Charmaine | 0 | 2 | 0% |
+| Wincy | 0 | 1 | 0% |
 | Harsha | 0 | 1 | 0% |
 
 ### Incan Gold
@@ -178,14 +183,17 @@
 | Amy | 1 | 1 | 50% |
 | Garrick | 2 | 2 | 50% |
 | Kristy | 0 | 1 | 0% |
+| Wincy | 1 | 0 | 100% |
 | Tara | 0 | 2 | 0% |
+| Natalie | 0 | 1 | 0% |
 | Summer | 1 | 3 | 25% |
 | Feli | 0 | 1 | 0% |
 | Adam(Allan) | 0 | 1 | 0% |
 | Allan | 0 | 3 | 0% |
 | Hayes | 0 | 1 | 0% |
+| Justin | 0 | 1 | 0% |
 | Tyler | 0 | 1 | 0% |
-| Oliver | 0 | 5 | 0% |
+| Oliver | 0 | 6 | 0% |
 
 ### Quest
 
@@ -217,25 +225,27 @@
 
 | Player | Wins | Losses | Win % |
 | --- | --- | --- | --- |
-| Oliver | 9 | 3 | 75% |
+| Oliver | 10 | 3 | 77% |
 | Garrick | 7 | 3 | 70% |
 | Gillian | 3 | 0 | 100% |
 | Phoebe | 2 | 1 | 67% |
 | Mia | 2 | 0 | 100% |
+| Allan | 3 | 2 | 60% |
 | Tara | 2 | 2 | 50% |
 | Summer | 3 | 3 | 50% |
 | Emma | 2 | 0 | 100% |
-| Wincy | 2 | 0 | 100% |
 | Vivian | 1 | 0 | 100% |
-| Allan | 2 | 2 | 50% |
+| Natalie | 1 | 0 | 100% |
+| Wincy | 2 | 1 | 67% |
 | Anna | 2 | 1 | 67% |
 | Feli | 1 | 1 | 50% |
 | Kristy | 1 | 0 | 100% |
 | Leo | 1 | 0 | 100% |
-| Charmaine(Oliver) | 1 | 0 | 100% |
 | Jovan | 2 | 1 | 67% |
 | Hayes | 1 | 2 | 33% |
 | Tyler | 1 | 1 | 50% |
+| Charmaine | 1 | 1 | 50% |
+| Justin | 1 | 1 | 50% |
 | Harsh | 2 | 3 | 40% |
 | Howard | 1 | 3 | 25% |
 | Amy | 1 | 2 | 33% |
@@ -245,7 +255,6 @@
 | Alex(Oliver) | 0 | 1 | 0% |
 | Akash | 0 | 1 | 0% |
 | Charmaine(Amy) | 0 | 1 | 0% |
-| Justin | 0 | 1 | 0% |
 | Joanne | 0 | 1 | 0% |
 | Egor | 1 | 3 | 25% |
 | Peter | 0 | 2 | 0% |
