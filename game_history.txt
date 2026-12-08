@@ -132,3 +132,11 @@ Allan: +1.30, Charmaine: -0.70, Justin: +1.30, Natalie: -0.70, Oliver: +1.30, Wi
 Allan: +1.30, Charmaine: -0.70, Justin: +1.30, Natalie: -0.70, Oliver: +1.30, Wincy: -0.70
 11/30/2026|Secret Hitler|Oliver,Allan,Justin,Natalie;Charmaine,Wincy|0;1
 Allan: +1.30, Charmaine: -0.70, Justin: +1.30, Natalie: +2.20, Oliver: +1.30, Wincy: -0.70
+12/07/2026|Codenames|Oliver,Ethan(Oliver),Harsh,Alexandra,Garrick;Tyler,Wes(Tyler),Mia,Tara|0;1
+Alexandra: +2.20, Ethan(Oliver): +2.20, Garrick: +1.30, Harsh: +2.20, Mia: -1.60, Oliver: +1.30, Tara: -1.60, Tyler: -0.70, Wes(Tyler): -0.70
+12/07/2026|Codenames|Wes,Howard,Mia,Tyler,Tara;Oliver,Garrick,Feli,Ethan(Oliver),Harsh,Alexandra|0;1
+Alexandra: -0.70, Ethan(Oliver): -1.60, Feli: -1.60, Garrick: -1.60, Harsh: -1.60, Howard: +2.20, Mia: +2.20, Oliver: -1.60, Tara: +2.20, Tyler: +2.20, Wes: +2.20
+12/07/2026|Codenames|Wes,Howard,Mia,Tyler,Tara;Oliver,Garrick,Feli,Ethan(Oliver),Harsh,Alexandra|0;1
+Alexandra: -0.70, Ethan(Oliver): -0.70, Feli: -1.60, Garrick: -1.60, Harsh: -0.70, Howard: +2.20, Mia: +2.20, Oliver: -1.60, Tara: +2.20, Tyler: +2.20, Wes: +2.20
+12/07/2026|Secret Hitler|Wes,Howard,Tara,Garrick,Ethan(Oliver);Oliver,Feli,Harsh,Alexandra|0;1
+Alexandra: -0.70, Ethan(Oliver): +2.20, Feli: -1.60, Garrick: +1.30, Harsh: -0.70, Howard: +2.20, Oliver: -1.60, Tara: +2.20, Wes: +2.20
